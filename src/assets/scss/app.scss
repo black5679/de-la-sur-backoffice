@@ -1,0 +1,27 @@
+// Core files
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+
+@import "variables";
+@import "variables-dark";
+
+@import "bootstrap/scss/bootstrap";
+
+@import "config/root";
+@import "config/theme-default";
+
+// Structure
+@import "structure/topbar";
+@import "structure/sidenav";
+@import "structure/layout";
+@import "structure/footer";
+
+// Components
+@import "components/dropdown";
+@import "components/widgets";
+
+// Pages
+@import "pages/authentication";
+
+// Plugins
+@import "plugins/simplebar";
